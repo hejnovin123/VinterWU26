@@ -1,1 +1,74 @@
-/* Här skrivs all din CSS */
+
+header {
+     background-color: rgba(35, 75, 120, 1);
+     color: white;
+     text-align: center;
+     padding: 30px;
+     height: 150px; 
+     width: 100%;
+     box-sizing: border-box;
+ }
+
+
+nav {
+    background-color: rgba(35, 75, 120, 1);
+    padding: 15px;
+    text-align: center;
+    height: 55px;
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+
+}
+
+h1, h2, h3 {
+    color: rgba(35, 75, 120, 1);
+
+}
+
+button {
+    background-color: rgba(35, 75, 120, 1);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: rgba(35, 75, 120, 1);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    height: 70px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.box {
+     background-color: #e8edf5;
+     height: 200px;
+     padding: 20px;
+     border-radius: 10px;
+     text-align: center;
+     box-sizing: border-box;
+}
+
+.box:hover { 
+    background-color: #d0dfef;
+    cursor: pointer;
+}
+
+ .box img { 
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+ }
+
